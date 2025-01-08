@@ -255,7 +255,7 @@ A better mount should also be designed so that the Jetson is fixed in place
 
 ## OrangeCube
 
-<img src="https://github.com/jimnyspots/jimny-wiki/blob/main/images/components_sketch.svg" width="300">
+<img src="https://github.com/jimnyspots/jimny-wiki/blob/main/images/orange_cube.svg" width="300">
 <br>
 <br>
 
